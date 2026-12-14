@@ -1,0 +1,23 @@
+SourceSave Privacy Policy
+Last updated: December 14, 2026
+
+SourceSave is a browser extension that lets users save page URLs into folders and copy saved links.
+
+Information SourceSave handles
+When the extension popup is opened, SourceSave reads the active tab's URL so it can offer to save that page. It saves the URL only when the user selects "Save link." The extension stores saved URLs, folder names, and trash recovery dates locally in the browser using chrome.storage.local.
+
+SourceSave does not read the browser's history list, monitor browsing in the background, send this information to the developer or other parties, or use analytics or an external server.
+
+Clipboard
+When a user selects a Copy option, SourceSave copies the selected saved URL or URLs to the clipboard. This happens only in response to that user action.
+
+Storage and deletion
+Saved information remains in the browser's local extension storage until the user deletes it. Deleted folders can be restored from the trash for up to 30 days; after that they are permanently deleted. Users can also permanently delete items from the trash.
+
+Chrome Web Store Limited Use
+SourceSave's use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements:
+https://developer.chrome.com/docs/webstore/program-policies/user-data-faq/
+
+Contact
+For questions about this policy, use the SourceSave privacy repository:
+https://github.com/PresentrAI/sourcesave-privacy/issues
